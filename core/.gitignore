@@ -1,0 +1,8 @@
+# Flutter/Dart Library
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Ignorar o lock na library
+pubspec.lock

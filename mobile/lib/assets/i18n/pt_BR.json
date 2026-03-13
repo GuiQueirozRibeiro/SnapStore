@@ -1,0 +1,185 @@
+{
+    "app_name" : "Snap",
+   
+    "onboard_title1" : "Bem-vindo ao Snap",
+    "onboard_sub_title1" : "A melhor loja virtual que você vai conhecer!",
+    "onboard_title2" : "Tenha um app feito para você",
+    "onboard_sub_title2" : "Aqui no snap você tem variás opções para compras, onde uma dessas opções pode até ser sua!",
+    "onboard_title3" : "Começe agora!",
+    "onboard_sub_title3" : "Crie seu perfil e comece a fazer suas compras ou vendas, o aplicativo snap é todo feito para e pelos nossos usuários",
+
+    "promotion_title1" : "Bem-vindo à nossa loja!",
+    "promotion_content1" : "\tSomos uma loja online especializada em vendas de produtos diversos. Oferecemos uma ampla variedade de itens, desde eletrônicos e móveis até roupas e acessórios. Com qualidade garantida e preços competitivos, temos o que você procura. Aproveite nossas promoções e faça suas compras com toda a comodidade!",
+    "promotion_title2" : "Frete grátis em todos os pedidos!",
+    "promotion_content2" : "\tNa nossa loja, oferecemos frete grátis em todos os pedidos, sem valor mínimo de compra. Entregamos para todo o país com agilidade e segurança. Aproveite essa vantagem exclusiva e faça suas compras sem preocupações!",
+    "promotion_title3" : "Promoção de Inverno",
+    "promotion_content3" : "\tAproveite nossa promoção de inverno com descontos imperdíveis! Compre casacos, botas, cobertores e muito mais com preços incríveis. Mantenha-se aquecido e estiloso neste inverno com nossas ofertas especiais!",
+
+    "login_title": "Conta de login",
+    "sign_up_title": "Criação de conta",
+
+    "login": "ENTRAR",
+    "sign_up": "CADASTRAR",
+    "sign_in": "CRIAR",
+
+    "success_email_send": "E-mail enviado com sucesso",
+    "forgot_password_mensage": "Verifique o e-mail enviado para prosseguir com a recuperação de senha",
+
+    "without_account": "Não tem uma conta ? ",
+    "with_account": "Já tem uma conta ? ",
+    "forgot_password" : "Esqueceu a senha ? ",
+    "reset_password": "Redefinir senha",
+
+    "name_field" : "Nome",
+    "email_field" : "E-mail",
+    "password_field" : "Senha",
+
+    "name_required" : "Nome é obrigatório!",
+    "name_invalid" : "Nome deve ter pelo menos 3 caracteres",
+
+    "email_required" : "E-mail é obrigatório!",
+    "email_invalid" : "Por favor, coloque um e-mail válido",
+
+    "password_required" : "Senha é obrigatória!",
+    "password_invalid" : "Senha inválida. Mínimo de 8 caracteres: 1 letra maiúscula, 1 letra minúscula, 1 número e 1 caractere especial",
+
+    "confirm_password": "Confirme a Senha",
+    "passwords_do_not_match": "Senhas informadas não conferem",
+
+    "social_name_field": "Nome Social",
+    "social_name_invalid": "Nome social precisa ter no mínimo 3 letras",
+
+    "number_field": "Número",
+    "phone_number_invalid": "Número de telefone inválido (formato: (XX)XXXXX-XXXX)",
+
+    "age_field": "Idade",
+    "age_invalid": "Por favor, insira uma idade válida",
+    "age_requirement": "Você precisa ser maior de idade",
+
+    "bio_field": "Bio",
+    "bio_invalid": "Bio precisa ter no mínimo 10 letras",
+
+    "cpf_field": "CPF",
+    "cpf_invalid": "Por favor, insira um CPF válido (formato: XXX.XXX.XXX-XX)",
+
+    "gender_field": "Gênero",
+    "enter_gender": "Digite seu gênero",
+
+    "male": "Masculino",
+    "female": "Feminino",
+    "non_binary": "Não-binário",
+    "other": "Outro",
+
+    "image_url": "Url da Imagem",
+    "url_invalid": "Informe uma Url válida!",
+    "no_url": "Informe a Url",
+
+    "take_photo": "Tirar Foto",
+    "gallery": "Galeria",
+    "no_image": "Nenhuma imagem!",
+
+    "error_occurred": "Ocorreu um erro!",
+    "unexpected_error": "Ocorreu um erro inesperado!",
+    "error_saving_user": "Ocorreu um erro para salvar o usuário",
+    "error_saving_product": "Ocorreu um erro para salvar o produto",
+    "email_exists": "E-mail já cadastrado",
+    "operation_not_allowed": "Operação não permitida!",
+    "too_many_attemps": "Acesso bloqueado temporariamente. Tente mais tarde",
+    "email_not_found": "E-mail não encontrado",
+    "invalid_password": "Senha informada não confere",
+    "user_disabled": "A conta do usuário foi desabilitada",
+    "authentication_error": "Ocorreu um erro no processo de autenticação!",
+    "token_refresh_error": "Usuário não pode atualizar o token",
+    "gif_error": "Erro ao carregar o GIF",
+
+    "price_field": "Preço",
+    "price_invalid": "Informe um preço válido",
+
+    "description_field": "Descrição",
+    "description_required": "Descrição é obrigatória",
+    "description_invalid": "Descrição precisa no mínimo de 10 letras",
+
+    "selected_categories": "Categorias Selecionadas",
+    "press_button_below": "Aperte o botão abaixo",
+
+    "skip" : "Pular",
+    "next" : "Proximo",
+    "done" : "pronto",
+    "back": "Voltar",
+    "continue": "Continuar",
+    "send": "Enviar",
+    "undo": "Desfazer",
+    "close": "Fechar",
+    "select": "Selecione",
+    "total": "Total",
+    "yes": "Sim",
+    "no": "Não",
+    "error": "Erro",
+    "ok": "Ok",
+    "save": "Salvar",
+    "are_you_sure": "Tem Certeza?",
+
+    "search" : "Procurar",
+
+    "top_selling" : "Mais Vendidos",
+    "increasing_price": "Preço crescente",
+    "decreasing_price": "Preço decrescente",
+
+    "categories": "Categorias",
+    "select_category" : "Selecionar Categoria",
+    "see_all": "Ver tudo",
+
+    "products": "Produtos",
+    "product_form": "Formulário Produto",
+
+    "success_message": "Produto adicionado com sucesso!",
+    "no_product_found": "Nenhum produto encontrado",
+    "info_message_no_product": "Você ainda não adicionou nenhum produto!",
+    "error_message_product_delete": "Não foi possível excluir o produto",
+    "delete_product": "Excluir Produto",
+
+    "all": "Todos",
+    "favorites": "Favoritos",
+
+    "description": "Descrição:",
+    "address": "Endereço:",
+    "show_less": "Mostrar Menos",
+    "show_more": "Mostrar Mais",
+
+    "orders": "Pedidos",
+
+    "info_message_no_order": "Você ainda não realizou nenhuma compra!",
+    "error_message_order": "Não foi possível fazer o pedido",
+
+    "profile": "Perfil",
+    "profile_form": "Formulário Perfil",
+
+    "hello": "Olá",
+    "no_additional_information": "Sem informações adicionais",
+    "age": "Idade",
+    "gender": "Gênero",
+    "bio": "Bio:",
+    "bio_not_provided": "Bio não fornecida",
+    "contact_me": "Entre em contato comigo:",
+    "email": "E-mail:",
+    "number": "Telefone:",
+
+    "delete_account": "Excluir conta",
+    "logout_account": "Sair da conta",
+
+    "cart": "Carrinho",
+
+    "error_message_no_cep": "Não foi possivel encontrar um cep na sua conta",
+    "remove_item_from_cart": "Quer remover o item do carrinho?",
+    "buy": "Comprar",
+
+    "enter_your_cep": "Informe seu CEP",
+    "enter_cep": "Digite seu CEP",
+    "send_to": "Enviar para",
+    "error_getting_cep_data": "Ocorreu um erro ao obter os dados do CEP",
+
+    "view_on_map": "Ver no Mapa",
+    "location_not_provided": "Localização não informada!",
+    "current_location": "Localização atual",
+    "select_on_map": "Selecione no Mapa"
+}

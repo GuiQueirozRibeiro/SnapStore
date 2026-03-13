@@ -1,0 +1,185 @@
+{
+    "app_name" : "Snap",
+
+    "onboard_title1" : "Welcome to Snap",
+    "onboard_sub_title1" : "The best online store you will ever find!",
+    "onboard_title2" : "Have an app made just for you",
+    "onboard_sub_title2" : "Here at Snap, you have several options for shopping, where one of these options could even be yours!",
+    "onboard_title3" : "Start now!",
+    "onboard_sub_title3" : "Create your profile and start making your purchases or sales; the Snap app is entirely made for and by our users",
+
+    "promotion_title1": "Welcome to our store!",
+    "promotion_content1": "\tWe are an online store specialized in selling various products. We offer a wide variety of items, from electronics and furniture to clothing and accessories. With guaranteed quality and competitive prices, we have what you're looking for. Take advantage of our promotions and make your purchases with complete convenience!",
+    "promotion_title2": "Free shipping on all orders!",
+    "promotion_content2" : "\tAt our store, we offer free shipping on all orders, with no minimum purchase amount. We deliver nationwide with speed and security. Take advantage of this exclusive advantage and make your purchases worry-free!",
+    "promotion_title3" : "Winter Sale",
+    "promotion_content3" : "\tEnjoy our winter sale with unbeatable discounts! Buy jackets, boots, blankets, and much more at incredible prices. Stay warm and stylish this winter with our special offers!",
+
+    "login_title": "Login Account",
+    "sign_up_title": "Create Account",
+
+    "login": "LOG IN",
+    "sign_up": "SIGN UP",
+    "sign_in": "SIGN IN",
+
+    "success_email_send": "Email sent successfully",
+    "forgot_password_mensage": "Check the email sent to proceed with password recovery",
+
+    "without_account": "Don't have an account ? ",
+    "with_account": "Already have an account ? ",
+    "forgot_password" : "Forgot password ? ",
+    "reset_password" : "Reset Password",
+
+    "name_field" : "Name",
+    "email_field" : "E-mail",
+    "password_field" : "Password",
+
+    "name_required" : "Name is required!",
+    "name_invalid" : "Name must be at least 3 characters long",
+
+    "email_required" : "E-mail is required!",
+    "email_invalid" : "Please enter a valid e-mail address",
+
+    "password_required" : "Password is required!",
+    "password_invalid" : "Invalid password. Minimum 8 characters: 1 uppercase, 1 lowercase, 1 number, and 1 special character",
+
+    "confirm_password": "Confirm Password",
+    "passwords_do_not_match": "Passwords do not match",
+
+    "social_name_field": "Social Name",
+    "social_name_invalid": "Social name must have at least 3 letters",
+
+    "number_field": "Number",
+    "phone_number_invalid": "Invalid phone number (format: (XX)XXXXX-XXXX)",
+
+    "age_field": "Age",
+    "age_invalid": "Please enter a valid age",
+    "age_requirement": "You need to be of legal age",
+
+    "bio_field": "Bio",
+    "bio_invalid": "Bio must have at least 10 letters",
+
+    "cpf_field": "CPF",
+    "cpf_invalid": "Please enter a valid CPF (format: XXX.XXX.XXX-XX)",
+
+    "gender_field": "Gender",
+    "enter_gender": "Enter your gender",
+
+    "male": "Male",
+    "female": "Female",
+    "non_binary": "Non-binary",
+    "other": "Other",
+
+    "image_url": "Image URL",
+    "url_invalid": "Enter a valid URL!",
+    "no_url": "Enter the URL",
+
+    "take_photo": "Take Photo",
+    "gallery": "Gallery",
+    "no_image": "No image!",
+
+    "error_occurred": "An error occurred!",
+    "unexpected_error": "Unexpected error",
+    "error_saving_user": "An error occurred while saving the user",
+    "error_saving_product": "An error occurred while saving the product",
+    "email_exists": "E-mail already registered",
+    "operation_not_allowed": "Operation not allowed!",
+    "too_many_attemps": "Access temporarily blocked. Please try again later",
+    "email_not_found": "E-mail not found",
+    "invalid_password": "Invalid password",
+    "user_disabled": "The user account has been disabled",
+    "authentication_error": "An error occurred during the authentication process!",
+    "token_refresh_error": "User can't refresh the token",
+    "gif_error": "Failed to load GIF",
+
+    "price_field": "Price",
+    "price_invalid": "Enter a valid price",
+
+    "description_field": "Description",
+    "description_required": "Description is required",
+    "description_invalid": "Description must have at least 10 letters",
+
+    "selected_categories": "Selected Categories",
+    "press_button_below": "Press the button below",
+
+    "skip" : "Skip",
+    "next" : "Next",
+    "done" : "Done",
+    "back": "Back",
+    "continue": "Continue",
+    "send": "Send",
+    "undo": "Undo",
+    "close": "Close",
+    "select": "Select",
+    "total": "Total",
+    "yes": "Yes",
+    "no": "No",
+    "error": "Error",
+    "ok": "Ok",
+    "save": "Save",
+    "are_you_sure": "Are you sure?",
+
+    "search" : "Search",
+
+    "top_selling" : "Top Selling",
+    "increasing_price": "Increasing price",
+    "decreasing_price": "Decreasing price",
+   
+    "categories": "Categories",
+    "select_category" : "Select Category",
+    "see_all": "See all",
+
+    "products": "Products",
+    "product_form": "Product Form",
+
+    "success_message": "Product added successfully!",
+    "no_product_found": "No product found",
+    "info_message_no_product": "You haven't added any products yet!",
+    "error_message_product_delete": "Failed to delete the product",
+    "delete_product": "Delete Product",
+
+    "all": "All",
+    "favorites": "Favorites",
+
+    "description": "Description:",
+    "address": "Address:",
+    "show_less": "Show Less",
+    "show_more": "Show More",
+
+    "orders": "Orders",
+
+    "info_message_no_order": "You haven't made any purchases yet!",
+    "error_message_order": "Failed to place the order",
+
+    "profile": "Profile",
+    "profile_form": "Profile Form",
+
+    "hello": "Hello",
+    "no_additional_information": "No additional information",
+    "age": "Age",
+    "gender": "Gender",
+    "bio": "Bio:",
+    "bio_not_provided": "Bio not provided",
+    "contact_me": "Contact me:",
+    "email": "E-mail:",
+    "number": "Phone number:",
+
+    "delete_account": "Delete account",
+    "logout_account": "Logout account",
+
+    "cart": "Cart",
+
+    "error_message_no_cep": "Unable to find a zip code in your account",
+    "remove_item_from_cart": "Do you want to remove the item from the cart?",
+    "buy": "Buy",
+
+    "enter_your_cep": "Enter your ZIP code",
+    "enter_cep": "Enter ZIP code",
+    "send_to": "Send to",
+    "error_getting_cep_data": "An error occurred while retrieving the ZIP code data",
+
+    "view_on_map": "View on Map",
+    "location_not_provided": "Location not provided!",
+    "current_location": "Current Location",
+    "select_on_map": "Select on Map"
+}
